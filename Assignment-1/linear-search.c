@@ -1,5 +1,6 @@
 #include<stdio.h>
 
+//Performs linear search on an array
 int linearSearch(int find, int *array, int arrayLen) {
 
   for(int i = 0; i < arrayLen; i++){
@@ -11,6 +12,7 @@ int linearSearch(int find, int *array, int arrayLen) {
   return -1;
 }
 
+//Takes input for an array
 void inputArray(int *array, int arrayLen) {
 
   int input;
@@ -24,6 +26,7 @@ void inputArray(int *array, int arrayLen) {
 
 }
 
+//Prints the elements in the array
 void printArray(int *array, int arrayLen){
 
   printf("The array is: ");
